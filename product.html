@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dot2Note</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><a class="brand" href="./">🖍️ DOT2NOTE</a><h1 id="name"></h1><p class="lead" id="tag"></p><div id="btns"></div></div></header>
+<main class="wrap" id="main"></main><footer id="foot"></footer>
+<script>
+const slug=new URLSearchParams(location.search).get('p');
+fetch('products.json').then(r=>r.json()).then(d=>{
+  const p=d.products.find(x=>x.slug===slug);
+  if(!p){document.getElementById('main').innerHTML='<p>Product not found. <a href="./">Back to all products</a></p>';return}
+  document.title=p.name+' · Dot2Note'; document.getElementById('name').textContent=p.name; document.getElementById('tag').textContent=p.tagline;
+  document.getElementById('btns').innerHTML=[p.etsy&&`<a class="btn" href="${p.etsy}">Get it on Etsy</a>`,p.gumroad&&`<a class="btn alt" href="${p.gumroad}">Get it on Gumroad</a>`].filter(Boolean).join('');
+  let h=`<a class="back" href="./">← All products</a><div style="margin:12px 0"><img src="${p.cover}" alt="${p.name}"></div>`;
+  if(p.pills) h+=`<div class="pills">${p.pills.map(t=>`<span>${t}</span>`).join('')}</div>`;
+  if(p.videos&&p.videos.length) h+=`<h2>See it in action</h2><div class="grid">${p.videos.map(v=>`<video controls preload="metadata" poster="${v.poster}" src="${v.src}"></video>`).join('')}</div>`;
+  if(p.images&&p.images.length) h+=`<h2>What's inside</h2><div class="grid">${p.images.map(i=>`<img src="${i.src}" alt="${i.alt||''}" loading="lazy">`).join('')}</div>`;
+  document.getElementById('main').innerHTML=h;
+  const s=d.shop; document.getElementById('foot').innerHTML=`© ${s.name} · <a href="${s.instagram}">Instagram</a> · <a href="${s.youtube}">YouTube</a>`;
+});
+</script></body></html>

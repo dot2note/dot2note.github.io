@@ -1,0 +1,13 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#FCF6E5;color:#2b1a0a;line-height:1.5}
+a{color:inherit}.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{border-top:10px solid #E8453C;padding:26px 0 10px;text-align:center}.brand{font-weight:800;color:#E8453C;letter-spacing:.14em;text-decoration:none}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.05;margin:10px 0;letter-spacing:-.03em}h1 span{color:#E8453C}h2{font-size:28px;margin:40px 0 12px}
+.lead{color:#6b4c2a;font-size:19px;margin:0 auto 18px;max-width:640px}
+.btn{display:inline-block;background:#E8453C;color:#fff;font-weight:800;padding:13px 28px;border-radius:40px;text-decoration:none;margin:5px}.btn.alt{background:#2b1a0a}
+img,video{width:100%;display:block;border-radius:16px;border:3px solid #2b1a0a;box-shadow:0 6px 0 #eadfc9}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin:26px 0}
+.card{background:#fff;border:3px solid #2b1a0a;border-radius:20px;padding:14px;box-shadow:0 6px 0 #eadfc9;text-decoration:none;display:block}
+.card img{border:0;box-shadow:none;border-radius:12px}.card h3{margin:12px 4px 4px;font-size:22px}.card p{margin:0 4px 10px;color:#6b4c2a;font-size:15px}.price{font-weight:800;color:#E8453C;margin:0 4px 6px}
+.pills{text-align:center}.pills span{display:inline-block;background:#fff;border:2px solid #2b1a0a;border-radius:30px;padding:6px 16px;margin:4px;font-weight:700}
+footer{text-align:center;color:#6b4c2a;padding:40px 0 50px;font-size:14px}.back{display:inline-block;margin:14px 0;font-weight:700;text-decoration:none;color:#6b4c2a}
+.grid.products{grid-template-columns:repeat(auto-fill,minmax(280px,340px))}

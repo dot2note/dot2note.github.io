@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dot2Note · Printable and HTML learning tools</title><meta name="description" content="Printable and HTML learning tools for kids, families and small businesses.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><a class="brand" href="./">🖍️ DOT2NOTE</a><h1>Printables &amp; tools <span>made with crayons</span></h1><p class="lead" id="tag"></p><div id="shopbtns"></div></div></header>
+<main class="wrap"><h2>Products</h2><div class="grid products" id="grid"></div><noscript>Please enable JavaScript to see the products.</noscript></main>
+<footer id="foot"></footer>
+<script>
+fetch('products.json').then(r=>r.json()).then(d=>{
+  const s=d.shop; document.getElementById('tag').textContent=s.tagline;
+  document.getElementById('shopbtns').innerHTML=`<a class="btn" href="${s.etsy}">Shop on Etsy</a><a class="btn alt" href="${s.gumroad}">Shop on Gumroad</a>`;
+  document.getElementById('grid').innerHTML=d.products.map(p=>`<a class="card" href="product.html?p=${encodeURIComponent(p.slug)}"><img src="${p.cover}" alt="${p.name}" loading="lazy"><h3>${p.name}</h3>${p.price?`<div class="price">${p.price}</div>`:''}<p>${p.tagline}</p></a>`).join('');
+  document.getElementById('foot').innerHTML=`© ${s.name} · <a href="${s.instagram}">Instagram</a> · <a href="${s.youtube}">YouTube</a>`;
+});
+</script></body></html>

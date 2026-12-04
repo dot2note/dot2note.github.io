@@ -1,0 +1,10 @@
+# Dot2Note showcase site
+
+Promo-only site. Contains no paid product files.
+
+## Add a product
+1. Make a folder `assets/<slug>/` and put the product's images and videos in it.
+2. Add an entry to `products.json` (copy the existing one): slug, name, tagline, cover, etsy, gumroad, price, pills, videos, images.
+3. Commit. The home page and a `product.html?p=<slug>` page appear automatically.
+
+Only list products that are live and for sale.

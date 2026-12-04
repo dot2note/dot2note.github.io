@@ -1,0 +1,33 @@
+{
+  "shop": {
+    "name": "Dot2Note",
+    "tagline": "Printable and HTML learning tools for kids, families and small businesses.",
+    "etsy": "https://www.etsy.com/shop/Dot2Note",
+    "gumroad": "https://dot2note.gumroad.com",
+    "instagram": "https://www.instagram.com/dot2note",
+    "youtube": "https://www.youtube.com/@Dot2NotePlayGround"
+  },
+  "products": [
+    {
+      "slug": "kids-learning-mega-bundle",
+      "name": "Kids Learning Mega Bundle",
+      "tagline": "119 printable pages + 3 HTML tools + 136 crayon-style drawings for homeschool and classroom. Instant digital download.",
+      "cover": "assets/kids-learning-mega-bundle/01-mega-bundle-cover.jpg",
+      "etsy": "https://www.etsy.com/listing/4624698970",
+      "gumroad": "https://dot2note.gumroad.com/l/kids_learning_mega_bundle",
+      "price": "$8.99",
+      "pills": ["7 printable packs", "3 HTML tools", "136 drawings", "12-page guide"],
+      "videos": [
+        {"src": "assets/kids-learning-mega-bundle/dot2note-learning-journal-demo.mp4", "poster": "assets/kids-learning-mega-bundle/04-learning-journal.jpg"},
+        {"src": "assets/kids-learning-mega-bundle/dot2note-listing-video-1-bundle-tour.mp4", "poster": "assets/kids-learning-mega-bundle/01-mega-bundle-cover.jpg"}
+      ],
+      "images": [
+        {"src": "assets/kids-learning-mega-bundle/02-whats-inside.jpg", "alt": "Posters, reward charts, worksheets, cards, picture books, bedtime cards, coloring pages and 3 HTML tools"},
+        {"src": "assets/kids-learning-mega-bundle/03-136-drawings.jpg", "alt": "136 crayon-style drawings"},
+        {"src": "assets/kids-learning-mega-bundle/04-learning-journal.jpg", "alt": "Learning journal with Easy, Medium and Challenge levels"},
+        {"src": "assets/kids-learning-mega-bundle/05-reward-charts.jpg", "alt": "Six printable reward charts"},
+        {"src": "assets/kids-learning-mega-bundle/06-how-it-works.jpg", "alt": "Download, print or open the tools, then color and learn"}
+      ]
+    }
+  ]
+}
