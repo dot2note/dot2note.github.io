@@ -12,6 +12,8 @@ REST = "/home/claude/restaurantkit/product/Dot2Note-Restaurant-Kit/1-HTML-Tools"
 MEGA_ETSY = "https://www.etsy.com/listing/4624698970"
 SPROUT_ETSY = "https://www.etsy.com/listing/4631644659"
 SHOP = "https://www.etsy.com/shop/Dot2Note"
+HOST_ETSY = "https://www.etsy.com/listing/4631626419"
+REST_ETSY = "https://www.etsy.com/listing/4631640995"
 
 def csv_block(kit):
     return {"sel": "#bCsv", "title": "CSV export is in the full version",
@@ -67,17 +69,17 @@ DEMOS = [
     # ---------- Host Kit ----------
     dict(src=f"{HOST}/welcome-book.html", dst="welcome-book", name="Welcome Book Builder",
          title="DEMO · Welcome Book Builder for Airbnb Hosts · Dot2Note",
-         etsy=SHOP, button="Get the Host Kit on Etsy",
+         etsy=HOST_ETSY, button="Get the Host Kit on Etsy",
          line="Build your welcome book free. Demo pages carry a DEMO watermark; the full Host Kit prints and saves clean.",
          wm=[".pg"]),
     dict(src=f"{HOST}/sign-maker.html", dst="sign-maker", name="Sign Maker",
          title="DEMO · Wi-Fi & House Sign Maker for Hosts · Dot2Note",
-         etsy=SHOP, button="Get the Host Kit on Etsy",
+         etsy=HOST_ETSY, button="Get the Host Kit on Etsy",
          line="Design your Wi-Fi and house signs free. Demo signs carry a DEMO watermark; the full Host Kit prints clean.",
          wm=[".face"]),
     dict(src=f"{HOST}/booking-tracker.html", dst="booking-tracker", name="Booking & Profit Tracker",
          title="DEMO · Booking & Profit Tracker for Hosts · Dot2Note",
-         etsy=SHOP, button="Get the Host Kit on Etsy",
+         etsy=HOST_ETSY, button="Get the Host Kit on Etsy",
          line="Explore the tracker with example bookings. Add up to 5 of your own; the full Host Kit has no limits and CSV export.",
          wm_print_body=True,
          css="@media(max-width:640px){.tabs{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.tabs .seg{flex-wrap:nowrap}table.t{display:block;max-width:100%;overflow-x:auto}}",
@@ -90,12 +92,12 @@ DEMOS = [
     # ---------- Restaurant Kit ----------
     dict(src=f"{REST}/menu-maker.html", dst="menu-maker", name="Menu Maker",
          title="DEMO · Menu Maker for Restaurants & Cafés · Dot2Note",
-         etsy=SHOP, button="Get the Restaurant Kit on Etsy",
+         etsy=REST_ETSY, button="Get the Restaurant Kit on Etsy",
          line="Design your menu free. Demo menus carry a DEMO watermark; the full Restaurant Kit prints and saves clean.",
          wm=[".sheet"]),
     dict(src=f"{REST}/food-cost-calculator.html", dst="food-cost", name="Food Cost Calculator",
          title="DEMO · Food Cost Calculator · Dot2Note",
-         etsy=SHOP, button="Get the Restaurant Kit on Etsy",
+         etsy=REST_ETSY, button="Get the Restaurant Kit on Etsy",
          line="Try it with the example dishes and add up to 3 of your own. The full Restaurant Kit has no limits and CSV export.",
          wm_print_body=True,
          blocks=[csv_block("Restaurant Kit")],
@@ -103,7 +105,7 @@ DEMOS = [
                 "text": "The demo lets you add 3 dishes. Cost your whole menu with the full Restaurant Kit."}]),
     dict(src=f"{REST}/tip-out-calculator.html", dst="tip-out", name="Tip-Out Calculator",
          title="DEMO · Tip-Out Calculator · Dot2Note",
-         etsy=SHOP, button="Get the Restaurant Kit on Etsy",
+         etsy=REST_ETSY, button="Get the Restaurant Kit on Etsy",
          line="Try the tip pool with the example team and add up to 3 people. The full Restaurant Kit has no limits and CSV export.",
          wm_print_body=True,
          blocks=[csv_block("Restaurant Kit")],
