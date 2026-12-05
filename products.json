@@ -11,12 +11,12 @@
   "products": [
     {
       "slug": "kids-learning-mega-bundle",
+      "demos": [{"name": "Learning Journal", "url": "kids-journal/"}, {"name": "CrayonTalk drawings", "url": "crayontalk/"}, {"name": "Printables maker", "url": "printables/"}],
       "name": "Kids Learning Mega Bundle",
       "tagline": "119 printable pages + 3 HTML tools + 136 crayon-style drawings for homeschool and classroom. Instant digital download.",
       "cover": "assets/kids-learning-mega-bundle/01-mega-bundle-cover.jpg",
       "etsy": "https://www.etsy.com/listing/4624698970",
       "gumroad": "https://dot2note.gumroad.com/l/kids_learning_mega_bundle",
-      "demo": "kids-journal/",
       "price": "$8.99",
       "pills": [
         "7 printable packs",
@@ -59,6 +59,7 @@
     },
     {
       "slug": "sprout-math",
+      "demos": [{"name": "Sprout Math app", "url": "sprout-math/"}],
       "name": "Sprout Math: K–8 Practice Kit",
       "tagline": "A practice app with 50 skills from Kindergarten to Grade 8, plus 100 printable worksheets with answer keys. Instant digital download. The app is best on a laptop, desktop or Chromebook.",
       "cover": "assets/sprout-math/cover.jpg",
@@ -101,6 +102,7 @@
     },
     {
       "slug": "host-kit",
+      "demos": [{"name": "Welcome Book", "url": "welcome-book/"}, {"name": "Sign Maker", "url": "sign-maker/"}, {"name": "Booking Tracker", "url": "booking-tracker/"}],
       "name": "Airbnb Host Kit",
       "tagline": "3 editable browser tools + 31 printables for vacation rental hosts. Instant digital download. Not affiliated with Airbnb, Vrbo or Booking.com.",
       "cover": "assets/host-kit/cover.jpg",
@@ -147,6 +149,7 @@
     },
     {
       "slug": "restaurant-kit",
+      "demos": [{"name": "Menu Maker", "url": "menu-maker/"}, {"name": "Food Cost Calculator", "url": "food-cost/"}, {"name": "Tip-Out Calculator", "url": "tip-out/"}],
       "name": "Restaurant Kit",
       "tagline": "3 editable browser tools + 32 printables for restaurants, cafes and food trucks. Instant digital download.",
       "cover": "assets/restaurant-kit/cover.jpg",

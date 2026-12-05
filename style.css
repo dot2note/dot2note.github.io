@@ -19,3 +19,5 @@ footer{text-align:center;color:#6b4c2a;padding:40px 0 50px;font-size:14px}.back{
 .audiences li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:#F2B134}
 .audiences .hosts::before{background:#4F9D8F}.audiences .food::before{background:#E07A61}
 .instant{text-transform:uppercase;letter-spacing:.2em;font-size:13px;color:#7a6e60;margin:14px 0}
+
+.demos{text-align:center;background:#fff;border:3px dashed #2b1a0a;border-radius:20px;padding:18px 14px;margin:18px 0}.demos h2{margin:0 0 4px}.demos p{margin:0 0 10px}.btn.demo{background:#1A1A2E;padding:11px 20px}
