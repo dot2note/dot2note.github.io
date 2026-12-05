@@ -10,3 +10,7 @@ Promo-only site. Contains no paid product files.
 3. Commit. The home page and a `product.html?p=<slug>` page appear automatically.
 
 Only list products that are live and for sale.
+
+## Live demos
+Demo builds go in their own folder (e.g. `kids-journal/index.html`) and are linked with a `demo` field in `products.json`.
+Demos are cut-down previews: a banner with the Etsy link, only 2 months unlocked, and a DEMO watermark on every PDF. Never upload the full product file.
