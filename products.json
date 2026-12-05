@@ -16,17 +16,177 @@
       "etsy": "https://www.etsy.com/listing/4624698970",
       "gumroad": "https://dot2note.gumroad.com/l/kids_learning_mega_bundle",
       "price": "$8.99",
-      "pills": ["7 printable packs", "3 HTML tools", "136 drawings", "12-page guide"],
+      "pills": [
+        "7 printable packs",
+        "3 HTML tools",
+        "136 drawings",
+        "12-page guide"
+      ],
       "videos": [
-        {"src": "assets/kids-learning-mega-bundle/dot2note-learning-journal-demo.mp4", "poster": "assets/kids-learning-mega-bundle/04-learning-journal.jpg"},
-        {"src": "assets/kids-learning-mega-bundle/dot2note-listing-video-1-bundle-tour.mp4", "poster": "assets/kids-learning-mega-bundle/01-mega-bundle-cover.jpg"}
+        {
+          "src": "assets/kids-learning-mega-bundle/dot2note-learning-journal-demo.mp4",
+          "poster": "assets/kids-learning-mega-bundle/04-learning-journal.jpg"
+        },
+        {
+          "src": "assets/kids-learning-mega-bundle/dot2note-listing-video-1-bundle-tour.mp4",
+          "poster": "assets/kids-learning-mega-bundle/01-mega-bundle-cover.jpg"
+        }
       ],
       "images": [
-        {"src": "assets/kids-learning-mega-bundle/02-whats-inside.jpg", "alt": "Posters, reward charts, worksheets, cards, picture books, bedtime cards, coloring pages and 3 HTML tools"},
-        {"src": "assets/kids-learning-mega-bundle/03-136-drawings.jpg", "alt": "136 crayon-style drawings"},
-        {"src": "assets/kids-learning-mega-bundle/04-learning-journal.jpg", "alt": "Learning journal with Easy, Medium and Challenge levels"},
-        {"src": "assets/kids-learning-mega-bundle/05-reward-charts.jpg", "alt": "Six printable reward charts"},
-        {"src": "assets/kids-learning-mega-bundle/06-how-it-works.jpg", "alt": "Download, print or open the tools, then color and learn"}
+        {
+          "src": "assets/kids-learning-mega-bundle/02-whats-inside.jpg",
+          "alt": "Posters, reward charts, worksheets, cards, picture books, bedtime cards, coloring pages and 3 HTML tools"
+        },
+        {
+          "src": "assets/kids-learning-mega-bundle/03-136-drawings.jpg",
+          "alt": "136 crayon-style drawings"
+        },
+        {
+          "src": "assets/kids-learning-mega-bundle/04-learning-journal.jpg",
+          "alt": "Learning journal with Easy, Medium and Challenge levels"
+        },
+        {
+          "src": "assets/kids-learning-mega-bundle/05-reward-charts.jpg",
+          "alt": "Six printable reward charts"
+        },
+        {
+          "src": "assets/kids-learning-mega-bundle/06-how-it-works.jpg",
+          "alt": "Download, print or open the tools, then color and learn"
+        }
+      ]
+    },
+    {
+      "slug": "sprout-math",
+      "name": "Sprout Math: K–8 Practice Kit",
+      "tagline": "A practice app with 50 skills from Kindergarten to Grade 8, plus 100 printable worksheets with answer keys. Instant digital download. The app is best on a laptop, desktop or Chromebook.",
+      "cover": "assets/sprout-math/cover.jpg",
+      "etsy": "https://www.etsy.com/listing/4631644659",
+      "gumroad": "https://dot2note.gumroad.com/l/sprout-math",
+      "price": "$8.99",
+      "pills": [
+        "50 skills",
+        "100 worksheets",
+        "Answer keys",
+        "K–8"
+      ],
+      "videos": [],
+      "images": [
+        {
+          "src": "assets/sprout-math/03-app.jpg",
+          "alt": "The practice app explains every answer"
+        },
+        {
+          "src": "assets/sprout-math/04-styles.jpg",
+          "alt": "Manga or colour style"
+        },
+        {
+          "src": "assets/sprout-math/05-worksheets.jpg",
+          "alt": "100 worksheets with answer keys"
+        },
+        {
+          "src": "assets/sprout-math/06-skills.jpg",
+          "alt": "50 skills from Kindergarten to Grade 8"
+        },
+        {
+          "src": "assets/sprout-math/07-extras.jpg",
+          "alt": "Reference charts, tracker and certificates"
+        },
+        {
+          "src": "assets/sprout-math/02-comic.jpg",
+          "alt": "Sprout Math comic"
+        }
+      ]
+    },
+    {
+      "slug": "host-kit",
+      "name": "Airbnb Host Kit",
+      "tagline": "3 editable browser tools + 31 printables for vacation rental hosts. Instant digital download. Not affiliated with Airbnb, Vrbo or Booking.com.",
+      "cover": "assets/host-kit/cover.jpg",
+      "etsy": "https://www.etsy.com/shop/Dot2Note",
+      "gumroad": "https://dot2note.gumroad.com/l/host-kit",
+      "price": "$12.99",
+      "pills": [
+        "3 editable tools",
+        "31 printables",
+        "US Letter + A4"
+      ],
+      "videos": [
+        {
+          "src": "assets/host-kit/video-1-wifi-sign.mp4",
+          "poster": "assets/host-kit/cover.jpg"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/host-kit/03-welcome-book.jpg",
+          "alt": "Welcome Book Builder"
+        },
+        {
+          "src": "assets/host-kit/04-book-pages.jpg",
+          "alt": "Pages of a finished welcome book"
+        },
+        {
+          "src": "assets/host-kit/05-sign-maker.jpg",
+          "alt": "Sign Maker with a Wi-Fi QR code"
+        },
+        {
+          "src": "assets/host-kit/06-signs.jpg",
+          "alt": "Signs in three looks"
+        },
+        {
+          "src": "assets/host-kit/07-tracker.jpg",
+          "alt": "Booking and Profit Tracker"
+        },
+        {
+          "src": "assets/host-kit/09-guest-pages.jpg",
+          "alt": "Printable guest pages"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-kit",
+      "name": "Restaurant Kit",
+      "tagline": "3 editable browser tools + 32 printables for restaurants, cafes and food trucks. Instant digital download.",
+      "cover": "assets/restaurant-kit/cover.jpg",
+      "etsy": "https://www.etsy.com/shop/Dot2Note",
+      "gumroad": "https://dot2note.gumroad.com/l/restaurant-kit",
+      "price": "$12.99",
+      "pills": [
+        "3 editable tools",
+        "32 printables",
+        "US Letter + A4"
+      ],
+      "videos": [
+        {
+          "src": "assets/restaurant-kit/video-1-menu-maker.mp4",
+          "poster": "assets/restaurant-kit/cover.jpg"
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/restaurant-kit/03-menu-maker.jpg",
+          "alt": "Menu Maker"
+        },
+        {
+          "src": "assets/restaurant-kit/04-menu-looks.jpg",
+          "alt": "Three menu looks"
+        },
+        {
+          "src": "assets/restaurant-kit/05-food-cost.jpg",
+          "alt": "Food Cost Calculator"
+        },
+        {
+          "src": "assets/restaurant-kit/06-tip-out.jpg",
+          "alt": "Tip-Out Calculator"
+        },
+        {
+          "src": "assets/restaurant-kit/08-daily.jpg",
+          "alt": "Opening, closing and cleaning checklists"
+        },
+        {
+          "src": "assets/restaurant-kit/12-guest.jpg",
+          "alt": "Signs and table tents"
+        }
       ]
     }
   ]
