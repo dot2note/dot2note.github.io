@@ -1,5 +1,7 @@
 # Dot2Note showcase site
 
+**Live site:** https://dot2note.github.io
+
 Promo-only site. Contains no paid product files.
 
 ## Add a product
