@@ -14,6 +14,6 @@ fetch('products.json').then(r=>r.json()).then(d=>{
   if(p.videos&&p.videos.length) h+=`<h2>See it in action</h2><div class="grid">${p.videos.map(v=>`<video controls preload="metadata" poster="${v.poster}" src="${v.src}"></video>`).join('')}</div>`;
   if(p.images&&p.images.length) h+=`<h2>What's inside</h2><div class="grid">${p.images.map(i=>`<img src="${i.src}" alt="${i.alt||''}" loading="lazy">`).join('')}</div>`;
   document.getElementById('main').innerHTML=h;
-  const s=d.shop; document.getElementById('foot').innerHTML=`© ${s.name} · <a href="${s.instagram}">Instagram</a> · <a href="${s.youtube}">YouTube</a>`;
+  const s=d.shop; document.getElementById('foot').innerHTML=`© ${s.name} · <a href="${s.instagram}">Instagram</a> · <a href="${s.youtube}">YouTube</a> · <a href="${s.facebook}">Facebook</a>`;
 });
 </script></body></html>

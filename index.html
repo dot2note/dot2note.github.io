@@ -12,6 +12,6 @@ fetch('products.json').then(r=>r.json()).then(d=>{
   const s=d.shop; document.getElementById('tag').textContent=s.tagline;
   document.getElementById('shopbtns').innerHTML=`<a class="btn" href="${s.etsy}">Shop on Etsy</a><a class="btn alt" href="${s.gumroad}">Shop on Gumroad</a>`;
   document.getElementById('grid').innerHTML=d.products.map(p=>`<a class="card" href="product.html?p=${encodeURIComponent(p.slug)}"><img src="${p.cover}" alt="${p.name}" loading="lazy"><h3>${p.name}</h3>${p.price?`<div class="price">${p.price}</div>`:''}<p>${p.tagline}</p></a>`).join('');
-  document.getElementById('foot').innerHTML=`© ${s.name} · <a href="${s.instagram}">Instagram</a> · <a href="${s.youtube}">YouTube</a>`;
+  document.getElementById('foot').innerHTML=`© ${s.name} · <a href="${s.instagram}">Instagram</a> · <a href="${s.youtube}">YouTube</a> · <a href="${s.facebook}">Facebook</a>`;
 });
 </script></body></html>
