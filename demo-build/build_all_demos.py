@@ -82,7 +82,6 @@ DEMOS = [
          etsy=HOST_ETSY, button="Get the Host Kit on Etsy",
          line="Explore the tracker with example bookings. Add up to 5 of your own; the full Host Kit has no limits and CSV export.",
          wm_print_body=True,
-         css="@media(max-width:640px){.tabs{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}.tabs .seg{flex-wrap:nowrap}table.t{display:block;max-width:100%;overflow-x:auto}}",
          blocks=[csv_block("Host Kit")],
          caps=[{"sel": "[data-act='addB']", "id": "host-bookings", "max": 5, "title": "Demo limit reached",
                 "text": "The demo lets you add 5 bookings. Track every booking, expense and cleaning with the full Host Kit."},
