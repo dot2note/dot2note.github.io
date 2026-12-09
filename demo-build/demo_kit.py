@@ -75,6 +75,8 @@ JS = r"""
 
 def make_demo(src, dst, cfg):
     html = open(src, encoding="utf-8").read()
+    if cfg.get("transform"):                # remove locked content from the page itself
+        html = cfg["transform"](html)
 
     css = BASE_CSS
     for sel in cfg.get("wm", []):           # watermark on preview pages (screen, PNG, PDF, print)

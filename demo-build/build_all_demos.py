@@ -2,6 +2,7 @@
 import sys
 sys.path.insert(0, "/home/claude")
 from demo_kit import make_demo
+import strip
 
 SITE = "/home/claude/dot2note.github.io"
 MEGA = "/home/claude/kidslearningmegabundle/Dot2Note-Mega-Bundle/1-HTML-Templates"
@@ -24,9 +25,25 @@ DEMOS = [
     dict(src=f"{MEGA}/crayontalk.html", dst="crayontalk", name="CrayonTalk",
          title="DEMO · CrayonTalk Crayon Illustrations · Dot2Note",
          etsy=MEGA_ETSY, button="Get the full bundle on Etsy",
-         line="Browse and recolor all the crayon drawings. Downloads (SVG and PNG) come with the full Mega Bundle.",
+         line="Explore and recolor 29 free drawings. All 136, with SVG and PNG downloads, come with the full Mega Bundle.",
+         transform=strip.crayontalk,
          blocks=[{"sel": "[data-dl], #dlSvgBtn, #dlPngBtn", "title": "Downloads are in the full version",
-                  "text": "Browse and recolor every drawing here for free. Download them as SVG and PNG with the Kids Learning Mega Bundle."}]),
+                  "text": "Recolor the free drawings here. Download all 136 as SVG and PNG with the Kids Learning Mega Bundle."}],
+         js=r"""
+(function(){
+  var locked = {};
+  illustrations.forEach(function(i){ if (i.draw('#000').indexOf('data-d2n-lock') !== -1) locked[i.id] = 1; });
+  function hit(e){
+    var c = e.target && e.target.closest && e.target.closest('.illus-card');
+    if (!c || !locked[c.dataset.id]) return;
+    if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    d2nDemoLock('This drawing is in the full version', 'The demo has 29 free drawings to explore and recolor. Get all 136 crayon drawings, with SVG and PNG downloads, in the Kids Learning Mega Bundle.');
+  }
+  window.addEventListener('click', hit, true);
+  window.addEventListener('keydown', hit, true);
+})();
+"""),
     dict(src=f"{MEGA}/crayontalk-printables.html", dst="printables", name="CrayonTalk Printables",
          title="DEMO · CrayonTalk Printables · Dot2Note",
          etsy=MEGA_ETSY, button="Get the full bundle on Etsy",
@@ -37,6 +54,7 @@ DEMOS = [
     dict(src=f"{SPROUT}/Sprout-Math-App.html", dst="sprout-math", name="Sprout Math",
          title="DEMO · Sprout Math K–8 Practice App · Dot2Note",
          etsy=SPROUT_ETSY, button="Get all 50 skills on Etsy",
+         transform=strip.sprout,
          line="2 free skills in every grade. The full kit has all 50 skills plus 100 printable worksheets.",
          replace=[(
              "<script>\n{\nconst {S,GRADES,rng}=SM;",

@@ -7,3 +7,5 @@ The demos are made from the product files in the private product repos.
 3. `python3 build_journal_demo.py <kids_journal_crayon.html> ../kids-journal/index.html` rebuilds the Learning Journal demo.
 
 Demo limits for each tool are set in `build_all_demos.py`. The shared banner, watermark, popup and caps are in `demo_kit.py`.
+
+For CrayonTalk, Sprout Math and the Learning Journal, `strip.py` removes the locked content from the demo file itself, so it can't be recovered from the page source.

@@ -6,7 +6,11 @@ Demo limits: banner + Etsy button, only this month and next month open,
 import sys
 
 src, dst = sys.argv[1], sys.argv[2]
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import strip
 html = open(src, encoding="utf-8").read()
+html = strip.journal(html)  # only the 2 free months' content goes into the demo
 
 ETSY = "https://www.etsy.com/listing/4624698970"
 SHOP = "https://www.etsy.com/shop/Dot2Note"

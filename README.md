@@ -16,10 +16,10 @@ Each demo is a cut-down copy of one product tool in its own folder, listed in th
 
 | Demo | Folder | Demo limits |
 | --- | --- | --- |
-| Learning Journal | `kids-journal/` | 2 months open, DEMO watermark on PDFs |
-| CrayonTalk | `crayontalk/` | browse and recolor everything, downloads locked |
+| Learning Journal | `kids-journal/` | May and June only (other months' content removed), DEMO watermark on PDFs |
+| CrayonTalk | `crayontalk/` | 29 of 136 drawings (the rest removed, shown as locked), downloads locked |
 | CrayonTalk Printables | `printables/` | DEMO watermark on pages, PDF and print |
-| Sprout Math | `sprout-math/` | 2 skills per grade (18 of 50) |
+| Sprout Math | `sprout-math/` | 2 skills per grade, 18 of 50 (the others' problem code removed) |
 | Welcome Book, Sign Maker, Menu Maker | `welcome-book/`, `sign-maker/`, `menu-maker/` | DEMO watermark on preview, PNG, PDF and print |
 | Booking Tracker | `booking-tracker/` | 5 bookings + 5 expenses, CSV locked, watermarked print |
 | Food Cost Calculator | `food-cost/` | 3 dishes, CSV locked, watermarked print |
